@@ -6,5 +6,6 @@
   "theme": "system",
   "enabledCssSnippets": [
     "custom-callouts"
-  ]
+  ],
+  "textFontFamily": "Helvetica,MathJax_Caligraphic"
 }
