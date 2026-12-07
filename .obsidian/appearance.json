@@ -7,5 +7,6 @@
   "enabledCssSnippets": [
     "custom-callouts"
   ],
-  "textFontFamily": "Helvetica,MathJax_Caligraphic"
+  "textFontFamily": "Helvetica,MathJax_Caligraphic",
+  "showRibbon": true
 }

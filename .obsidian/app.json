@@ -6,5 +6,6 @@
     "margin": "0",
     "downscalePercent": 75
   },
-  "readableLineLength": true
+  "readableLineLength": true,
+  "spellcheck": true
 }
